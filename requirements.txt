@@ -1,0 +1,7 @@
+# Versions of the competition's evaluation environment (Python 3.12)
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+onnxruntime==1.31.1

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+build/
+# competition data and organizer files are not redistributed
+data/
+research/data/
+local_score.py
+tools/local_score.py
+*.pkl
+research/*.joblib
